@@ -1,0 +1,30 @@
+# Bloque de la biblioteca para Moodle (Ayvurenda)
+
+[![Licencia: GPLv3](https://img.shields.io/badge/licencia-GPLv3+-blue.svg)](LICENSE)
+![Moodle](https://img.shields.io/badge/Moodle-4.5%E2%80%935.3-orange)
+![Estado](https://img.shields.io/badge/estado-alfa-red)
+
+Un bloque para Moodle que lleva [Ayvurenda](https://github.com/aguatacuperche/moodle-local_tekoayvurenda),
+la biblioteca escolar, al área personal, a la portada del sitio o a un curso: para cada lector, los libros que tiene
+prestados y hasta cuándo (los que van con retraso, marcados), los que le esperan o por los que espera su turno, y las
+entradas: la biblioteca, su carné y Ayvu rande, las voces de la biblioteca. A quien no es lector no le muestra nada.
+
+[Read in English](README.md)
+
+## Requisitos
+
+- Moodle 4.5 a 5.3.
+- Ayvurenda (`local_tekoayvurenda`) 0.27.0 o posterior.
+
+## Instalación
+
+Copia este repositorio en `blocks/tekoayvurenda` (desde Moodle 5.0, `public/blocks/tekoayvurenda`) y termina
+la instalación desde las notificaciones del sitio. Después añade el bloque al área personal, a la portada o a un curso.
+
+## Privacidad
+
+No guarda datos personales: muestra lo que guarda la biblioteca.
+
+## Licencia
+
+GNU GPL v3 o posterior. Desarrollado por Eraorahan.
