@@ -33,6 +33,9 @@
 <div class="block-tekoayvurenda">
 {{#libraries}}
     {{#showname}}<p class="block-tekoayvurenda-name">{{name}}</p>{{/showname}}
+    {{#remembers}}
+    <p class="block-tekoayvurenda-memory">{{#portrait}}<img src="{{portrait}}" alt="" width="40" height="40">{{/portrait}}<span>{{text}} <a href="{{url}}">{{label}}</a></span></p>
+    {{/remembers}}
     <p class="block-tekoayvurenda-heading">{{loansheading}}</p>
     {{^hasloans}}<p class="block-tekoayvurenda-none">{{none}}</p>{{/hasloans}}
     {{#hasloans}}
