@@ -23,7 +23,7 @@
         "loansheading": "Tus libros", "holdsheading": "Apartados o en camino", "none": "No tienes libros prestados.",
         "golibrarylabel": "Ir a la biblioteca", "cardlabel": "Mi carné", "springlabel": "Ayvu rande",
         "libraries": [{"name": "Biblioteca", "showname": false, "home": "#", "card": "#", "spring": "#",
-            "hasloans": true, "loans": [{"title": "El faro dormido", "url": "#", "when": "hasta el 3 nov", "late": false,
+            "hasloans": true, "textbooks": "", "loans": [{"title": "El faro dormido", "url": "#", "when": "hasta el 3 nov", "late": false,
                 "canrenew": true, "loanid": 7}],
             "hasholds": true, "holds": [{"title": "La sal del mar", "url": "#", "when": "te espera hasta el 30 oct", "ready": true}]}],
         "hasvisits": false, "visits": [], "desklabel": "Mostrador", "renewaction": "#", "renewlabel": "Ampliar",
@@ -38,13 +38,14 @@
     <p class="block-tekoayvurenda-memory">{{#portrait}}<img src="{{portrait}}" alt="" width="40" height="40">{{/portrait}}<span>{{text}} <a href="{{url}}">{{label}}</a></span></p>
     {{/remembers}}
     <p class="block-tekoayvurenda-heading">{{loansheading}}</p>
-    {{^hasloans}}<p class="block-tekoayvurenda-none">{{none}}</p>{{/hasloans}}
+    {{^hasloans}}{{^textbooks}}<p class="block-tekoayvurenda-none">{{none}}</p>{{/textbooks}}{{/hasloans}}
     {{#hasloans}}
     <ul class="block-tekoayvurenda-list">
         {{#loans}}<li{{#late}} class="block-tekoayvurenda-late"{{/late}}><a href="{{url}}">{{title}}</a> <span>{{when}}</span>
             {{#canrenew}}<form class="block-tekoayvurenda-renew" method="post" action="{{renewaction}}"><input type="hidden" name="sesskey" value="{{sesskey}}"><input type="hidden" name="loan" value="{{loanid}}"><input type="hidden" name="returnurl" value="{{renewback}}"><button type="submit" class="btn btn-link btn-sm p-0">{{renewlabel}}</button></form>{{/canrenew}}</li>{{/loans}}
     </ul>
     {{/hasloans}}
+    {{#textbooks}}<p class="block-tekoayvurenda-none">{{textbooks}}</p>{{/textbooks}}
     {{#hasholds}}
     <p class="block-tekoayvurenda-heading">{{holdsheading}}</p>
     <ul class="block-tekoayvurenda-list">
