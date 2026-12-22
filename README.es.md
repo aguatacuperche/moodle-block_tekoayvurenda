@@ -31,4 +31,4 @@ No guarda datos personales: muestra lo que guarda la biblioteca.
 
 ## Licencia
 
-GNU GPL v3 o posterior. Desarrollado por Eraorahan.
+GNU GPL v3 o posterior. © 2026 Eraorahan.

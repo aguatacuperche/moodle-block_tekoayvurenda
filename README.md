@@ -32,4 +32,4 @@ It keeps no personal data: it shows what the library keeps.
 
 ## Licence
 
-GNU GPL v3 or later. Developed by Eraorahan.
+GNU GPL v3 or later. © 2026 Eraorahan.

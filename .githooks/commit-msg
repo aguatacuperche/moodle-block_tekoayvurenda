@@ -2,8 +2,7 @@
 #
 # No commit of this repository carries the signature of an AI tool.
 #
-# The rule of Eraorahan for all its repositories, applied here since 2026-10-11 (history before it is not
-# rewritten). This hook stops the line before the commit exists; the «no-ai-signature» CI job checks the new commits
+# The rule of this repository. This hook stops the line before the commit exists; the «no-ai-signature» CI job checks the new commits
 # in case someone uses --no-verify.
 #
 # Turn it on in each clone (once): git config core.hooksPath .githooks
